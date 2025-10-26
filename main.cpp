@@ -8,8 +8,7 @@
 int main(){
 
     using namespace std;
-    orderbook book1("ASK book",orderbook::BookSide::ASK);
-    orderbook book2("BID book", orderbook::BookSide::BID);
+ 
     std::queue<order> Orderque;
     std::queue<order> Orderque2;
 
@@ -18,7 +17,7 @@ int main(){
     for(int i = 0; i < 100; i++){
         createOrderBatch(10, Orderque);
         order example;
-        printOrder(example);
+        example.printOrder();
         ProcessOrderBatch(Orderque, book1);
         createOrderBatch(10, Orderque2);
         ProcessOrderBatch(Orderque2, book2);

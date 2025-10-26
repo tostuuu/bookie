@@ -37,11 +37,12 @@ std::string order::generateID(){
 }
 
         order::order(){
-        order_side = order::side(0);
-        order_type = order::type(randomint(0, 1));
-        order_size = randomint(1, 1000);
-        if (order_type == order::MARKET){
-            price = -1;
+            order_side = order::side(randomint(0, 1)); // actually randm order side
+            order_type = order::type(randomint(0, 1));
+            order_size = randomint(1, 1000);
+            if (order_type == order::MARKET)
+            {
+                price = -1;
         }else{
             price = randomint(1, 10) / 10.0;
         }

@@ -48,8 +48,6 @@ class orderbook {
     std::string BookName;//the name of the book , user-assignable 
     std::map<double,long> BidBook;
     std::map<double,long> AskBook; // the actual book
-    BookSide orderbookSide;
-
     double BestBidPrice;
     double BestAskPrice;          // I can use this to match orders
     void executeOrder(order& orderin);
@@ -61,7 +59,7 @@ class orderbook {
 
 class tape{
     public:
-    std::vector<order> tape;
+    std::vector<order> Order_tape; //data structure that contains all orders
     void addToTape(order & orderin); //adds the order to the tape
     void PrintTape(); //prints the tape
     tape();//constructor

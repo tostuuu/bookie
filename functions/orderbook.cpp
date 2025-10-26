@@ -7,8 +7,8 @@
 #include <map>
 
 
-orderbook::orderbook(std::string name, orderbook::BookSide bookside){
-    orderbookSide = bookside;
+orderbook::orderbook(std::string name){
+    
     BidBook.clear();//clear the bid side
     AskBook.clear();//clear the ask side
     BookName = name;
