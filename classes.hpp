@@ -47,10 +47,10 @@ class orderbook {
 
     std::string BookName;//the name of the book , user-assignable 
     std::map<double,long> BidBook;
-    std::map<double,long> AskBook; // the actual book
+    std::map<double,long> AskBook; // the actual books
     double BestBidPrice;
     double BestAskPrice;          // I can use this to match orders
-    void executeOrder(order& orderin);
+    void executeOrder(order& orderin); // take liquidity from the book 
     double FindBestPrices(); // finds the best price in the book
     void addToBook(order& orderin);// adds orders to the new book
     void PrintBook(); 

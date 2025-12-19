@@ -12,8 +12,7 @@ orderbook::orderbook(std::string name){
     BidBook.clear();//clear the bid side
     AskBook.clear();//clear the ask side
     BookName = name;
-    BestBidPrice = 0.0000;
-    BestAskPrice = 0.0000;
+
     
 }
 
@@ -21,41 +20,62 @@ orderbook::orderbook(std::string name){
 void orderbook::addToBook(order& orderin){
     double OrderPrice = orderin.price;
     long OrderVolume = orderin.order_size;
-    orderbook::BookSide bookside;
-    if (orderin.order_side == order::BUY){
-        bookside = orderbook::BID;
-    }else if (orderin.order_side == order::SELL){
-        bookside = orderbook::ASK;
+    order::side OrderSide = orderin.order_side;
+    if (OrderSide == order::BUY)
+    {
+        if (OrderPrice == -1)
+        {
+            executeOrder(orderin);//? or &orderin in here ? 
+        }
+        else
+        { 
+            BidBook[OrderPrice] += OrderVolume;
+        }
     }
-    if (bookside == orderbook::BID){
-        BidBook[OrderPrice] = BidBook[OrderPrice] + OrderVolume;
-    }else if (bookside == orderbook::ASK){
-        AskBook[OrderPrice] = AskBook[OrderPrice] + OrderVolume;
+    else if (OrderSide == order::SELL)
+    {
+        if (OrderPrice == -1)
+        {
+            executeOrder(orderin); 
+        }
+        else
+        {
+            AskBook[OrderPrice] += OrderVolume;
+        }
     }
 }
 void orderbook::PrintBook(){
- 
-    std::string strside = "";
-    if (orderbookSide == orderbook::BID)
-    {
-        strside = "BID";
-    }else if (orderbookSide == orderbook::ASK)
-    {
-        strside = "ASK";
-    };
-                                    // execute the clear screen
-    std::cout << "Book: " << BookName << "\n - " << strside << " - " << std::endl;//print book name
-    if(!BidBook.empty()){
+
+    std::cout << "\033c";
+    std::cout.flush();
+    // execute the clear screen
+    std::cout << "Book: " << BookName << "\n - " << std::endl;//print book name
+    if(!BidBook.empty()) {
         for (auto const& [price, volume] : BidBook){
-            std::cout << "$ " << price << " - " << volume << " contracts" << std::endl;
+            std::cout << "---------------------------------------------------------------- \n BID - " << "$ " << price << " - " << volume << " contracts" << "\n"
+                      << std::endl;
         }
     }
     else{
-        std::cout << "Book is empty!" << std::endl;
+        std::cout << "Bid Book is empty!\n" << std::endl;
     }
-
+    if (!AskBook.empty())
+    {
+        for (auto const &[price, volume] : AskBook)
+        {
+            std::cout << "---------------------------------------------------------------- \n ASK - " << "$ " << price << " - " << volume << " contracts" << "\n"
+                      << std::endl;
+        }
+    }
+    else
+    {
+        std::cout << "Ask Book is empty!" << std::endl;
+    }
 }
 void orderbook::executeOrder(order &orderin)
 {
     // do nothing for now
 }
+
+// best BID is the HIGHEST
+//best ASK is the LOWEST 

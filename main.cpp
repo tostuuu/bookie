@@ -11,19 +11,16 @@ int main(){
  
     std::queue<order> Orderque;
     std::queue<order> Orderque2;
-
-    //{{1, 2},{3, 4}};
-    // ORDER MANAGEMENT //
-    for(int i = 0; i < 100; i++){
-        createOrderBatch(10, Orderque);
+    orderbook Mainbook("Main");
+        //{{1, 2},{3, 4}};
+        // ORDER MANAGEMENT //
+        for (int i = 0; i < 100; i++)
+    {
         order example;
         example.printOrder();
-        ProcessOrderBatch(Orderque, book1);
-        createOrderBatch(10, Orderque2);
-        ProcessOrderBatch(Orderque2, book2);
-        printFullBook(book1, book2);
+        Mainbook.addToBook(example);
+        Mainbook.PrintBook();
         wait(randomint(100, 300));
-        
     }
 
     return 0;
