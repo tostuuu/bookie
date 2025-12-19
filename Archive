@@ -1,0 +1,23 @@
+//STRside implementation for old book :
+orderbook::BookSide bookside;
+
+    if (orderin.order_side == order::BUY){
+        bookside = orderbook::BID;
+    }else if (orderin.order_side == order::SELL){
+        bookside = orderbook::ASK;
+    }
+    if (bookside == orderbook::BID){
+        BidBook[OrderPrice] = BidBook[OrderPrice] + OrderVolume;
+    }else if (bookside == orderbook::ASK){
+        AskBook[OrderPrice] = AskBook[OrderPrice] + OrderVolume;
+    }
+
+    //Print book implementation (old)
+
+    if (orderbookSide == orderbook::BID)
+    {
+        strside = "BID";
+    }else if (orderbookSide == orderbook::ASK)
+    {
+        strside = "ASK";
+    };
