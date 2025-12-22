@@ -74,8 +74,128 @@ void orderbook::PrintBook(){
 }
 void orderbook::executeOrder(order &orderin)
 {
-    // do nothing for now
+    long double price = orderin.price;
+    int volume = orderin.order_size;
+    enum order::type type = orderin.order_type;
+    enum order::side side = orderin.order_side;
+    int PartFilledVolume;
+    // Now we check if the price exist in the book
+    //before anything we get the best prices - the ones where orders get executed
+
+    //leaving this here so I can refernce it when implementing
+    
+
+    
+
+        // bestBid = BidBook.rbegin();
+        //
+        switch (side)
+        {
+        case order::BUY:
+
+        long double bestAskprice;
+        int bestAskVolume;
+            if (!AskBook.empty())
+            {
+                auto AskIt = AskBook.begin();
+                bestAskprice = AskIt->first;
+                bestAskVolume = AskIt->second;
+            }else{
+                std::cout << "ASK BOOK IS EMPTY!";
+            }
+        switch (type)
+        {
+            case order::MARKET:
+
+            if(!AskBook.empty())
+            {
+                // BUY - Market - Book is NOT empty
+                if (volume <= bestAskVolume)
+                {
+                    AskBook[bestAskprice] -= volume;
+                    if (AskBook[bestAskprice] == 0){
+                        AskBook.erase(bestAskprice);
+                    }
+                    std::cout << "ORDER FILLED - BUY " << volume << " Contracts @" << bestAskprice << "$";
+                }
+            }else{
+                // BUY - Market - Book IS empty
+                std::cout << "ORDER CANCELLED - insufficient liquidity \n";
+                
+            }
+            break;
+
+            case order::LIMIT:
+            if (!AskBook.empty())
+            {
+                // BUY - Limit - Book is NOT empty
+                if (price >= bestAskprice){
+                    if (volume <= bestAskVolume){
+                        AskBook[bestAskprice] -= volume;
+                        if (AskBook[bestAskprice]==0){
+                            AskBook.erase(bestAskprice);
+                        }
+                    }else{//part fill implementation
+                        }
+                }else{
+                    addToBook(orderin);//still a valid order, not executable now tho
+                    std::cout << "ORDER PLACED - " << volume << " Contracts @" << price <<"$ \n";
+                }
+            }else{
+                // BUY - Limit - Book IS empty
+                addToBook(orderin);
+                std::cout << "ORDER PLACED - " << volume << " Contracts @" << price << "$ \n";
+            }
+
+            break;
+
+        }
+
+        break;
+
+        case order::SELL:
+            long double bestBidprice;
+            int bestBidVolume;
+
+                if (!BidBook.empty())
+            {
+                auto BitIt = BidBook.rbegin();
+                bestBidprice = BitIt->first;
+                bestBidVolume = BitIt->second;
+            }else{
+                std::cout << "BID BOOK IS EMPTY!";
+            }
+
+            switch (type)
+            {
+            case order::MARKET:
+
+                if (!BidBook.empty())
+                {
+                    // SELL - Market - Book is NOT empty
+                }else{
+                    // SELL - Market - Book IS empty
+                    std::cout << "ORDER CANCELLED - insufficient liquidity \n";
+                }
+                break;
+
+            case order::LIMIT:
+                if (!BidBook.empty())
+                {
+                    // SELL - Limit - Book is NOT empty
+                }else{
+                    // SELL - Limit - Book IS empty
+                }
+
+                break;
+            }
+        break;
+    }
+
+
+    
 }
 
 // best BID is the HIGHEST
 //best ASK is the LOWEST 
+// BEST PRICES MUST BE EXHAUSTED FIRST BEFORE ORDERS CAN BE EXECUTED AT ANY OTHER PRICE
