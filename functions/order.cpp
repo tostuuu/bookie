@@ -52,13 +52,11 @@ std::string order::generateID(){
         timestamp = getTime();
         is_filled = false;
         cancelled = false;
+        partFilled = false;
     }
 void order::printOrder(){
     std::cout <<"Order ID: " << ID << ", " << "Price: " << price << ", " << "Order Size: " << order_size << ", " << enumstostring(order_side, order_type) << ", " << "time: " << timestamp << "\n"<< std::endl;
 }
 
 
-void order::partFilled(){
-
-}
 

@@ -5,6 +5,11 @@
 #include <queue>
 #include <map>
 #include <thread>
+
+void clearscreen(){
+    std::cout << "\033c";
+    std::cout.flush();
+}
 int main(){
 
     using namespace std;
@@ -14,13 +19,18 @@ int main(){
     orderbook Mainbook("Main");
         //{{1, 2},{3, 4}};
         // ORDER MANAGEMENT //
-        for (int i = 0; i < 100; i++)
-    {
-        order example;
-        example.printOrder();
-        Mainbook.addToBook(example);
+    std::queue<order> queue;
+    createOrderBatch(100, queue);
+    ProcessOrderBatch(queue, Mainbook, 'a');
+    Mainbook.PrintBook();
+    int orders = 30; //cleaner
+    for (int i=0;i<orders;i++){
+        order neworder;
+        neworder.order_side = order::BUY;
+        neworder.printOrder();
+        Mainbook.executeOrder(neworder);
         Mainbook.PrintBook();
-        wait(randomint(100, 300));
+        wait(100);
     }
 
     return 0;

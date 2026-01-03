@@ -27,7 +27,9 @@ class order{
         bool is_filled;
         bool cancelled;
         void printOrder();
-        void partFilled();//This function will be used when orders are partially filled I.E : when a limit order is placed and there is only a certain % of market for that specific price level 
+        bool partFilled;
+        //old - This function will be used when orders are partially filled I.E : when a limit order is placed and there is only a certain % of market for that specific price level 
+        //new(01/2026) - part fill is now implemented in the orderbook , part filled is now a bool used to track if a order has been part filled or not
         std::string generateID();
         order();
 };
