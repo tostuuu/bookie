@@ -50,10 +50,15 @@ class orderbook {
     std::string BookName;//the name of the book , user-assignable 
     std::map<double,long> BidBook;
     std::map<double,long> AskBook; // the actual books
-    double BestBidPrice;
-    double BestAskPrice;          // I can use this to match orders
+    long double bestAskprice;
+    int bestAskVolume;
+    long double bestBidprice;
+    int bestBidVolume; // I  use this to match orders
+    long double lastTradePriceASK = 0;
+    int lastTradeSizeASK = 0;
+    long double lastTradePriceBID = 0;
+    int lastTradeSizeBID = 0;
     void executeOrder(order& orderin); // take liquidity from the book 
-    double FindBestPrices(); // finds the best price in the book
     void addToBook(order& orderin);// adds orders to the new book
     void PrintBook(); 
     orderbook(std::string name);
@@ -62,7 +67,10 @@ class orderbook {
 class tape{
     public:
     std::vector<order> Order_tape; //data structure that contains all orders
-    void addToTape(order & orderin); //adds the order to the tape
+    order first;
+    order last;
+    long int tape_size;
+    void addToTape(order & orderin); // adds the order to the tape
     void PrintTape(); //prints the tape
     tape();//constructor
 };

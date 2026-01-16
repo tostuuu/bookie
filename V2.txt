@@ -6,3 +6,14 @@ CHANGES FOR V2
 - Order object to FIX message/ FIX message to Order functions implementation to eventually run the program with real market data 
 - User obeject implementation - each user will have its own "balance" , memeber function that returns order objects (the user creates a order) , adding the user's name in the tape as well
 - implement partiall fill function that : changes part fill flag, changes order object vol , adds to tape for tracking , etc 
+-implement window gui and UNDERSTAND IT : 
+sf::Window window(sf::VideoMode({800,800}),"mywindow",sf::Style::Default);
+    while(window.isOpen()){
+        
+        if(window.pollEvent()->is<sf::Event::Closed>()){
+            window.close();
+        }
+    }
+
+
+

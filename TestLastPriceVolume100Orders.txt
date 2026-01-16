@@ -1,0 +1,2872 @@
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 10000 Contracts @0.5$ 
+ORDER PLACED - BUY 10000 Contracts @0.4$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 0 @ $0|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 10000 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 0 @ $0|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.5 - 10000 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: F2F300B4, Price: 0.3, Order Size: 909,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 8C79C370, Price: -1, Order Size: 297,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 7C981ED2, Price: 0.7, Order Size: 101,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 95C49656, Price: -1, Order Size: 120,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 2C078B5F, Price: -1, Order Size: 998,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: C8FE1371, Price: -1, Order Size: 514,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: D066AD2E, Price: -1, Order Size: 661,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 8F43F2A6, Price: -1, Order Size: 576,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: E24B16A0, Price: 0.1, Order Size: 391,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: BBBDD57, Price: 0.8, Order Size: 140,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 2BD0D578, Price: 0.1, Order Size: 576,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 94E6EFEC, Price: 0.4, Order Size: 340,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: E66AC02B, Price: 0.5, Order Size: 574,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 64A0EBB0, Price: 0.1, Order Size: 865,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 68542483, Price: 0.1, Order Size: 272,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: D18F369, Price: -1, Order Size: 539,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: AC943D99, Price: -1, Order Size: 785,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: CDBA0278, Price: 1, Order Size: 99,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: EADCBEA7, Price: -1, Order Size: 971,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 26465677, Price: 0.1, Order Size: 293,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: E32433BD, Price: 0.7, Order Size: 844,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 3534EC22, Price: -1, Order Size: 970,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 5A9BD0FB, Price: -1, Order Size: 116,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 8BAD99EA, Price: 0.9, Order Size: 573,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: B253C1A7, Price: -1, Order Size: 635,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 16675AD5, Price: 0.7, Order Size: 921,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 943AA6A8, Price: 0.5, Order Size: 386,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 99D0A35, Price: -1, Order Size: 479,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 3EEB5ADB, Price: 0.7, Order Size: 683,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 1113F899, Price: -1, Order Size: 298,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: BD5668B6, Price: -1, Order Size: 585,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: A13BE1BE, Price: -1, Order Size: 28,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 773E38EF, Price: 0.4, Order Size: 559,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: EB9505A2, Price: -1, Order Size: 238,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: E1B7AF65, Price: -1, Order Size: 905,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: D230F2B1, Price: 0.9, Order Size: 799,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: CB7A04DB, Price: -1, Order Size: 626,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: C5D3B860, Price: -1, Order Size: 3,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 7A1448BC, Price: -1, Order Size: 315,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 13A986D3, Price: 0.7, Order Size: 936,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: EB3AFF4E, Price: -1, Order Size: 875,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: D43481C9, Price: 0.4, Order Size: 913,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: F30C38B9, Price: 0.9, Order Size: 475,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 95AD7E45, Price: -1, Order Size: 801,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: A8B3026A, Price: 1, Order Size: 994,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: EC8842F6, Price: 0.5, Order Size: 863,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 6D2FE30C, Price: 0.8, Order Size: 178,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: ACE0AF45, Price: -1, Order Size: 951,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: E9D68888, Price: 0.1, Order Size: 446,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 6417DD9D, Price: -1, Order Size: 278,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: C55B2A75, Price: -1, Order Size: 721,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 1951E46E, Price: -1, Order Size: 498,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: C039EC23, Price: 0.1, Order Size: 92,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 5A143A47, Price: -1, Order Size: 711,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: AB1A55AD, Price: 0.1, Order Size: 732,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: A9C3672, Price: -1, Order Size: 256,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: ABD8983F, Price: -1, Order Size: 362,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 59792AA5, Price: -1, Order Size: 993,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 8517E58D, Price: 0.4, Order Size: 484,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: CC191E4D, Price: 0.7, Order Size: 616,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 80D7EB48, Price: 0.1, Order Size: 545,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 7918A9E6, Price: -1, Order Size: 855,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 7BF85F68, Price: 0.6, Order Size: 130,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: FF918652, Price: -1, Order Size: 599,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 12FA6B02, Price: -1, Order Size: 773,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 19A14597, Price: 0.1, Order Size: 202,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: F72273A6, Price: 0.7, Order Size: 252,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 92DEE52A, Price: 0.9, Order Size: 429,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: BBA23AA8, Price: -1, Order Size: 746,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: F0AB750A, Price: 0.4, Order Size: 592,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: A5EB0D61, Price: -1, Order Size: 894,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: D9E977FA, Price: -1, Order Size: 810,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 57DA8596, Price: -1, Order Size: 827,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 37F7A617, Price: 0.1, Order Size: 912,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 1E8947ED, Price: 0.4, Order Size: 286,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: E157BC90, Price: 0.6, Order Size: 301,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 109421D, Price: -1, Order Size: 296,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 20A73C15, Price: 1, Order Size: 665,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: B45635B1, Price: 0.7, Order Size: 428,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 59C782BD, Price: -1, Order Size: 574,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 6094BD00, Price: -1, Order Size: 752,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: D6341982, Price: 0.3, Order Size: 390,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: A77C30CD, Price: 0.8, Order Size: 997,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 3D0AF147, Price: -1, Order Size: 143,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 9B6D80FE, Price: -1, Order Size: 670,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 12E0AAF7, Price: 0.3, Order Size: 63,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 59FF68A0, Price: -1, Order Size: 137,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: D58E2051, Price: 0.1, Order Size: 958,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 7178FA25, Price: 0.4, Order Size: 647,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 7C702DE3, Price: 0.8, Order Size: 874,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 5B3E0494, Price: 0.8, Order Size: 395,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: DEE0ACF, Price: 0.2, Order Size: 278,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: ED4FBD2A, Price: -1, Order Size: 827,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 945D53EE, Price: -1, Order Size: 371,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: A0CF8E0, Price: -1, Order Size: 194,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 839FEBFF, Price: 0.4, Order Size: 663,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 96E6555B, Price: 0.7, Order Size: 928,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 41298C22, Price: -1, Order Size: 333,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 28321D63, Price: 0.2, Order Size: 248,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: CD2CD818, Price: -1, Order Size: 699,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+ORDER PLACED - BUY 909 Contracts @0.3$ 
+ORDER FILLED - BUY 297 Contracts @0.5$
+ORDER PLACED - SELL 101 Contracts @0.7$ 
+ORDER FILLED - BUY 120 Contracts @0.5$
+ORDER FILLED - SELL 998 Contracts @0.4$
+ORDER FILLED - BUY 514 Contracts @0.5$
+ORDER FILLED - BUY 661 Contracts @0.5$
+ORDER FILLED - SELL 576 Contracts @0.4$
+ORDER FILLED - SELL 391 Contracts @0.4$ 
+ORDER FILLED - BUY 140 Contracts @0.5$ 
+ORDER PLACED - BUY 576 Contracts @0.1$ 
+ORDER FILLED - SELL 340 Contracts @0.4$ 
+ORDER PLACED - SELL 574 Contracts @0.5$ 
+ORDER PLACED - BUY 865 Contracts @0.1$ 
+ORDER FILLED - SELL 272 Contracts @0.4$ 
+ORDER FILLED - BUY 539 Contracts @0.5$
+ORDER FILLED - SELL 785 Contracts @0.4$
+ORDER FILLED - BUY 99 Contracts @0.5$ 
+ORDER FILLED - SELL 971 Contracts @0.4$
+ORDER PLACED - BUY 293 Contracts @0.1$ 
+ORDER PLACED - SELL 844 Contracts @0.7$ 
+ORDER FILLED - BUY 970 Contracts @0.5$
+ORDER FILLED - SELL 116 Contracts @0.4$
+ORDER PLACED - SELL 573 Contracts @0.9$ 
+ORDER FILLED - SELL 635 Contracts @0.4$
+ORDER PLACED - SELL 921 Contracts @0.7$ 
+ORDER FILLED - BUY 386 Contracts @0.5$ 
+ORDER FILLED - BUY 479 Contracts @0.5$
+ORDER FILLED - BUY 683 Contracts @0.5$ 
+ORDER FILLED - BUY 298 Contracts @0.5$
+ORDER FILLED - SELL 585 Contracts @0.4$
+ORDER FILLED - SELL 28 Contracts @0.4$
+ORDER FILLED - SELL 559 Contracts @0.4$ 
+ORDER FILLED - BUY 238 Contracts @0.5$
+ORDER FILLED - SELL 905 Contracts @0.4$
+ORDER PLACED - SELL 799 Contracts @0.9$ 
+ORDER FILLED - SELL 626 Contracts @0.4$
+ORDER FILLED - BUY 3 Contracts @0.5$
+ORDER FILLED - BUY 315 Contracts @0.5$
+ORDER PLACED - SELL 936 Contracts @0.7$ 
+ORDER FILLED - BUY 875 Contracts @0.5$
+ORDER FILLED - SELL 913 Contracts @0.4$ 
+ORDER FILLED - BUY 475 Contracts @0.5$ 
+ORDER FILLED - SELL 801 Contracts @0.4$
+ORDER FILLED - BUY 994 Contracts @0.5$ 
+ORDER FILLED - BUY 863 Contracts @0.5$ 
+ORDER PLACED - SELL 178 Contracts @0.8$ 
+ORDER FILLED - BUY 951 Contracts @0.5$
+ORDER PLACED - BUY 446 Contracts @0.1$ 
+ORDER FILLED - BUY 278 Contracts @0.5$
+Part fill - ORDER FILLED - SELL 499 Contracts @0.4$
+Final fill - ORDER FILLED - SELL 222 Contracts @0.3$
+ORDER FILLED - SELL 498 Contracts @0.3$
+ORDER PLACED - BUY 92 Contracts @0.1$ 
+Part fill - ORDER FILLED - SELL 189 Contracts @0.3$
+Final fill - ORDER FILLED - SELL 522 Contracts @0.1$
+ORDER PLACED - BUY 732 Contracts @0.1$ 
+ORDER FILLED - SELL 256 Contracts @0.1$
+ORDER FILLED - BUY 362 Contracts @0.5$
+Part fill - ORDER FILLED - BUY 34 Contracts @0.5$
+Final fill - ORDER FILLED - BUY 959 Contracts @0.7$
+ORDER PLACED - SELL 484 Contracts @0.4$ 
+Part fill - ORDER FILLED - BUY 484 Contracts @0.4$ 
+Final fill - ORDER FILLED - BUY 132 Contracts @0.7$ 
+ORDER PLACED - BUY 545 Contracts @0.1$ 
+ORDER FILLED - BUY 855 Contracts @0.7$
+ORDER PLACED - BUY 130 Contracts @0.6$ 
+ORDER FILLED - BUY 599 Contracts @0.7$
+Part fill - ORDER FILLED - SELL 130 Contracts @0.6$
+Final fill - ORDER FILLED - SELL 643 Contracts @0.1$
+ORDER FILLED - SELL 202 Contracts @0.1$ 
+ORDER FILLED - BUY 252 Contracts @0.7$ 
+ORDER PLACED - SELL 429 Contracts @0.9$ 
+ORDER FILLED - SELL 746 Contracts @0.1$
+ORDER PLACED - BUY 592 Contracts @0.4$ 
+Part fill - ORDER FILLED - SELL 592 Contracts @0.4$
+Final fill - ORDER FILLED - SELL 302 Contracts @0.1$
+Part fill - ORDER FILLED - BUY 5 Contracts @0.7$
+Part fill - ORDER FILLED - BUY 178 Contracts @0.8$
+Final fill - ORDER FILLED - BUY 627 Contracts @0.9$
+ORDER FILLED - BUY 827 Contracts @0.9$
+Part fill - ORDER FILLED - SELL 878 Contracts @0.1$ 
+ORDER PLACED - SELL 34 Contracts @0.1$ 
+Part fill - ORDER FILLED - BUY 34 Contracts @0.1$ 
+ORDER PLACED - BUY 252 Contracts @0.4$ 
+ORDER PLACED - SELL 301 Contracts @0.6$ 
+ORDER FILLED - BUY 296 Contracts @0.6$
+Part fill - ORDER FILLED - BUY 5 Contracts @0.6$ 
+Part fill - ORDER FILLED - BUY 347 Contracts @0.9$ 
+ORDER PLACED - BUY 313 Contracts @1$ 
+Part fill - ORDER FILLED - SELL 313 Contracts @1$ 
+ORDER PLACED - SELL 115 Contracts @0.7$ 
+Part fill - ORDER FILLED - SELL 252 Contracts @0.4$
+Part fill - ORDER FILLED - BUY 115 Contracts @0.7$
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 390 Contracts @0.3$ 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 997 Contracts @0.8$ 
+ORDER FILLED - SELL 143 Contracts @0.8$
+ASK BOOK IS EMPTY!
+ORDER: 9B6D80FE CANCELLED - insufficient liquidity 
+ORDER FILLED - SELL 63 Contracts @0.8$ 
+ASK BOOK IS EMPTY!
+ORDER: 59FF68A0 CANCELLED - insufficient liquidity 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 958 Contracts @0.1$ 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 647 Contracts @0.4$ 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 874 Contracts @0.8$ 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 395 Contracts @0.8$ 
+ORDER FILLED - SELL 278 Contracts @0.8$ 
+ORDER FILLED - SELL 827 Contracts @0.8$
+ORDER FILLED - SELL 371 Contracts @0.8$
+ASK BOOK IS EMPTY!
+ORDER: A0CF8E0 CANCELLED - insufficient liquidity 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 663 Contracts @0.4$ 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 928 Contracts @0.7$ 
+ASK BOOK IS EMPTY!
+ORDER: 41298C22 CANCELLED - insufficient liquidity 
+ORDER FILLED - SELL 248 Contracts @0.8$ 
+Part fill - ORDER FILLED - SELL 336 Contracts @0.8$
+Final fill - ORDER FILLED - SELL 363 Contracts @0.7$
+Order ID: 8DC3F430, Price: -1, Order Size: 466,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 8DC3F430 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1310 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 565 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.7|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: B3FD8218, Price: -1, Order Size: 647,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: B3FD8218 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1310 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 565 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.7|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 4170CF8E, Price: -1, Order Size: 319,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 4170CF8E CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1310 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 565 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.7|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 35E44002, Price: 0.8, Order Size: 437,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+ORDER PLACED - SELL 437 Contracts @0.8$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1310 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 565 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.7|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 437 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: C6570DAC, Price: 0.8, Order Size: 175,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+ORDER FILLED - BUY 175 Contracts @0.8$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1310 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 565 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 175 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 262 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 6382CE49, Price: 0.6, Order Size: 158,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+ORDER PLACED - BUY 158 Contracts @0.6$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1310 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 565 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 175 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 262 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 2EBA430B, Price: 0.7, Order Size: 706,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+ORDER PLACED - BUY 706 Contracts @0.7$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1310 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 1271 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 175 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 262 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 8DFEE6F3, Price: -1, Order Size: 351,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Part fill - ORDER FILLED - BUY 262 Contracts @0.8$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1310 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 1271 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 262 @ $0.8|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 133E67F0, Price: 0.4, Order Size: 239,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 239 Contracts @0.4$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 363 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 1271 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 262 @ $0.8|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 96E84129, Price: -1, Order Size: 804,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+ORDER FILLED - SELL 804 Contracts @0.7$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 804 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 467 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 262 @ $0.8|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 6E064DD8, Price: -1, Order Size: 860,  MARKET - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 6E064DD8 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 804 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 958 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 467 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 262 @ $0.8|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 29EBE2E9, Price: 0.1, Order Size: 128,  LIMIT - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 128 Contracts @0.1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 804 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 467 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 262 @ $0.8|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 49A959E5, Price: 0.9, Order Size: 867,  LIMIT - SELL , time: 16-1-2026-22:26:20-GMT+1
+
+ORDER PLACED - SELL 867 Contracts @0.9$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 804 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 467 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 262 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 867 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 268A4E8A, Price: 0.8, Order Size: 272,  LIMIT - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+ORDER PLACED - BUY 272 Contracts @0.8$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 804 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 467 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.8 - 272 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 262 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 867 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: E2E80477, Price: -1, Order Size: 633,  MARKET - SELL , time: 16-1-2026-22:26:20-GMT+1
+
+Part fill - ORDER FILLED - SELL 272 Contracts @0.8$
+Final fill - ORDER FILLED - SELL 361 Contracts @0.7$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 361 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 106 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 262 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 867 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 179249AA, Price: 1, Order Size: 381,  LIMIT - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+ORDER FILLED - BUY 381 Contracts @0.9$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 361 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 106 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 381 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 486 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 74404DAF, Price: 1, Order Size: 560,  LIMIT - SELL , time: 16-1-2026-22:26:20-GMT+1
+
+ORDER PLACED - SELL 560 Contracts @1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 361 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 1549 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 158 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 106 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 381 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 486 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 560 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 6BA26A2, Price: -1, Order Size: 995,  MARKET - SELL , time: 16-1-2026-22:26:20-GMT+1
+
+Part fill - ORDER FILLED - SELL 106 Contracts @0.7$
+Part fill - ORDER FILLED - SELL 158 Contracts @0.6$
+Final fill - ORDER FILLED - SELL 731 Contracts @0.4$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 731 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 818 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 381 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 486 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 560 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: E25C0420, Price: 0.9, Order Size: 298,  LIMIT - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+ORDER FILLED - BUY 298 Contracts @0.9$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 731 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 818 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 298 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 188 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 560 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: AFEA10AC, Price: -1, Order Size: 413,  MARKET - BUY , time: 16-1-2026-22:26:21-GMT+1
+
+Part fill - ORDER FILLED - BUY 188 Contracts @0.9$
+Final fill - ORDER FILLED - BUY 225 Contracts @1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 731 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 390 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 818 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 225 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 335 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 85F6F447, Price: 0.3, Order Size: 934,  LIMIT - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Part fill - ORDER FILLED - SELL 818 Contracts @0.4$ 
+Final fill - ORDER FILLED - SELL 116 Contracts @0.3$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 116 @ $0.3|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 1086 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 274 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 225 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 335 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: BDC571F, Price: -1, Order Size: 975,  MARKET - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Part fill - ORDER FILLED - SELL 274 Contracts @0.3$
+Final fill - ORDER FILLED - SELL 701 Contracts @0.1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 701 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 385 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 225 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 335 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 10F1344F, Price: -1, Order Size: 484,  MARKET - BUY , time: 16-1-2026-22:26:21-GMT+1
+
+Part fill - ORDER FILLED - BUY 335 Contracts @1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 701 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 385 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 335 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 34190639, Price: 0.6, Order Size: 679,  LIMIT - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+ORDER PLACED - SELL 679 Contracts @0.6$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 701 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 385 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 335 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 679 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 57520415, Price: 0.1, Order Size: 277,  LIMIT - BUY , time: 16-1-2026-22:26:21-GMT+1
+
+ORDER PLACED - BUY 277 Contracts @0.1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 701 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 662 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 335 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 679 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 2B993C07, Price: -1, Order Size: 638,  MARKET - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+ORDER FILLED - SELL 638 Contracts @0.1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 638 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 24 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 335 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 679 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 9C30E94E, Price: -1, Order Size: 122,  MARKET - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Part fill - ORDER FILLED - SELL 24 Contracts @0.1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 335 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 679 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 6A61AE3E, Price: 0.5, Order Size: 184,  LIMIT - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 184 Contracts @0.5$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 335 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.5 - 184 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 679 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: AFE6FA64, Price: -1, Order Size: 513,  MARKET - BUY , time: 16-1-2026-22:26:21-GMT+1
+
+Part fill - ORDER FILLED - BUY 184 Contracts @0.5$
+Final fill - ORDER FILLED - BUY 329 Contracts @0.6$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 329 @ $0.6|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 350 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 4DECA5BF, Price: 0.6, Order Size: 271,  LIMIT - SELL , time: 16-1-2026-22:26:22-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 271 Contracts @0.6$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 329 @ $0.6|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 621 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 553C01A8, Price: 0.9, Order Size: 506,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+ORDER FILLED - BUY 506 Contracts @0.6$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 506 @ $0.6|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 115 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: F5DE97BF, Price: -1, Order Size: 478,  MARKET - SELL , time: 16-1-2026-22:26:22-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER: F5DE97BF CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 506 @ $0.6|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.6 - 115 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: B646E96B, Price: 0.7, Order Size: 481,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+Part fill - ORDER FILLED - BUY 115 Contracts @0.6$ 
+ORDER PLACED - BUY 366 Contracts @0.7$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 366 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 3E08D227, Price: -1, Order Size: 496,  MARKET - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 3E08D227 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 366 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: A0FD5609, Price: 0.7, Order Size: 373,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 373 Contracts @0.7$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 739 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 745D2FC6, Price: 0.6, Order Size: 963,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 963 Contracts @0.6$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 963 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 739 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 917EC2A7, Price: -1, Order Size: 715,  MARKET - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 917EC2A7 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 963 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 739 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: B5C9A8D0, Price: 0.8, Order Size: 307,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 307 Contracts @0.8$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 24 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 963 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 739 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.8 - 307 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 9210B547, Price: -1, Order Size: 422,  MARKET - SELL , time: 16-1-2026-22:26:22-GMT+1
+
+Part fill - ORDER FILLED - SELL 307 Contracts @0.8$
+Final fill - ORDER FILLED - SELL 115 Contracts @0.7$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 115 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 963 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 624 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 1D0A7EDC, Price: 0.9, Order Size: 825,  LIMIT - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+ORDER PLACED - SELL 825 Contracts @0.9$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 115 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 963 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 624 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 825 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: A123B4CC, Price: -1, Order Size: 427,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+ORDER FILLED - SELL 427 Contracts @0.7$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 427 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 963 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 197 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 825 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 3136E31D, Price: -1, Order Size: 503,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Part fill - ORDER FILLED - SELL 197 Contracts @0.7$
+Final fill - ORDER FILLED - SELL 306 Contracts @0.6$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 306 @ $0.6|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 657 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 115 @ $0.6|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 825 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 518728C9, Price: -1, Order Size: 592,  MARKET - BUY , time: 16-1-2026-22:26:23-GMT+1
+
+ORDER FILLED - BUY 592 Contracts @0.9$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 306 @ $0.6|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 657 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 592 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 233 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 785B5EB0, Price: -1, Order Size: 609,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+ORDER FILLED - SELL 609 Contracts @0.6$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 609 @ $0.6|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 48 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 592 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 233 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 7890A89F, Price: -1, Order Size: 337,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Part fill - ORDER FILLED - SELL 48 Contracts @0.6$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 48 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 592 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 233 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 8512F1F8, Price: 0.9, Order Size: 284,  LIMIT - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 284 Contracts @0.9$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 48 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 592 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 517 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: F78A6C2A, Price: 0.6, Order Size: 78,  LIMIT - BUY , time: 16-1-2026-22:26:23-GMT+1
+
+ORDER PLACED - BUY 78 Contracts @0.6$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 48 @ $0.6|
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 78 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 592 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 517 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: BE992F99, Price: -1, Order Size: 295,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Part fill - ORDER FILLED - SELL 78 Contracts @0.6$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 78 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 592 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 517 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 2091429E, Price: -1, Order Size: 139,  MARKET - BUY , time: 16-1-2026-22:26:23-GMT+1
+
+ORDER FILLED - BUY 139 Contracts @0.9$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 78 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 139 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 378 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 99EAAD86, Price: -1, Order Size: 206,  MARKET - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER: 99EAAD86 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 78 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 139 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 378 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 4E587AB4, Price: -1, Order Size: 939,  MARKET - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER: 4E587AB4 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 78 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 139 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 378 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: FE59B808, Price: 1, Order Size: 22,  LIMIT - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 22 Contracts @1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 78 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 139 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 378 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 408D09C5, Price: -1, Order Size: 48,  MARKET - BUY , time: 16-1-2026-22:26:24-GMT+1
+
+ORDER FILLED - BUY 48 Contracts @0.9$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 78 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 48 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 330 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 65F541F, Price: 0.9, Order Size: 534,  LIMIT - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 534 Contracts @0.9$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 78 @ $0.6|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 48 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 864 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 3A4F9801, Price: 0.1, Order Size: 168,  LIMIT - BUY , time: 16-1-2026-22:26:24-GMT+1
+
+ORDER PLACED - BUY 168 Contracts @0.1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 78 @ $0.6|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 168 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 48 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 864 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 7630FA34, Price: -1, Order Size: 86,  MARKET - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+ORDER FILLED - SELL 86 Contracts @0.1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 86 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 82 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 48 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 864 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 6156C40, Price: -1, Order Size: 957,  MARKET - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+Part fill - ORDER FILLED - SELL 82 Contracts @0.1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 82 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 48 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 864 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: ED4CCB47, Price: -1, Order Size: 673,  MARKET - BUY , time: 16-1-2026-22:26:24-GMT+1
+
+ORDER FILLED - BUY 673 Contracts @0.9$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 82 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 673 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 191 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 50A9A74E, Price: 0.5, Order Size: 301,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+ORDER PLACED - BUY 301 Contracts @0.5$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 82 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 301 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 673 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 191 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 34A60CD1, Price: 0.6, Order Size: 266,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+ORDER PLACED - BUY 266 Contracts @0.6$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 82 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 301 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 266 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 673 @ $0.9|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.9 - 191 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 22 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: F28C27C6, Price: -1, Order Size: 368,  MARKET - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+Part fill - ORDER FILLED - BUY 191 Contracts @0.9$
+Part fill - ORDER FILLED - BUY 22 Contracts @1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 82 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 301 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 266 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: B789E47E, Price: 0.5, Order Size: 424,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 424 Contracts @0.5$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 82 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 725 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 266 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: F111AFB4, Price: -1, Order Size: 810,  MARKET - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: F111AFB4 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 82 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 725 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 266 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 4F2D99A1, Price: 0.3, Order Size: 317,  LIMIT - SELL , time: 16-1-2026-22:26:25-GMT+1
+
+Part fill - ORDER FILLED - SELL 266 Contracts @0.6$ 
+Final fill - ORDER FILLED - SELL 51 Contracts @0.5$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 51 @ $0.5|
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 674 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 6D392816, Price: -1, Order Size: 618,  MARKET - SELL , time: 16-1-2026-22:26:25-GMT+1
+
+ORDER FILLED - SELL 618 Contracts @0.5$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 618 @ $0.5|
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 56 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 805ACDFD, Price: 0.1, Order Size: 313,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 313 Contracts @0.1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 618 @ $0.5|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 313 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 56 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 94B0BE0, Price: 0.9, Order Size: 19,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 19 Contracts @0.9$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 618 @ $0.5|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 313 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.5 - 56 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.9 - 19 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 9F78212B, Price: -1, Order Size: 166,  MARKET - SELL , time: 16-1-2026-22:26:25-GMT+1
+
+Part fill - ORDER FILLED - SELL 19 Contracts @0.9$
+Part fill - ORDER FILLED - SELL 56 Contracts @0.5$
+Final fill - ORDER FILLED - SELL 91 Contracts @0.1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 91 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 222 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: FAAC8477, Price: -1, Order Size: 230,  MARKET - SELL , time: 16-1-2026-22:26:26-GMT+1
+
+Part fill - ORDER FILLED - SELL 222 Contracts @0.1$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 222 @ $0.1|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: A4C7007, Price: 0.4, Order Size: 485,  LIMIT - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 485 Contracts @0.4$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 222 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 485 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 5A286CFE, Price: 0.4, Order Size: 208,  LIMIT - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 208 Contracts @0.4$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 222 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 693 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 7727C9E2, Price: 0.7, Order Size: 743,  LIMIT - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 743 Contracts @0.7$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 222 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 693 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 743 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 1EE5BC1D, Price: 0.6, Order Size: 332,  LIMIT - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 332 Contracts @0.6$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 222 @ $0.1|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 693 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 332 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 743 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: ACEAFD63, Price: -1, Order Size: 206,  MARKET - SELL , time: 16-1-2026-22:26:26-GMT+1
+
+ORDER FILLED - SELL 206 Contracts @0.7$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 206 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 693 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 332 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 537 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 64A491EC, Price: 0.5, Order Size: 313,  LIMIT - SELL , time: 16-1-2026-22:26:26-GMT+1
+
+ORDER FILLED - SELL 313 Contracts @0.7$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 313 @ $0.7|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 693 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.6 - 332 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.7 - 224 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: DA337925, Price: -1, Order Size: 934,  MARKET - SELL , time: 16-1-2026-22:26:26-GMT+1
+
+Part fill - ORDER FILLED - SELL 224 Contracts @0.7$
+Part fill - ORDER FILLED - SELL 332 Contracts @0.6$
+Final fill - ORDER FILLED - SELL 378 Contracts @0.4$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 378 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 315 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 43978167, Price: -1, Order Size: 721,  MARKET - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 43978167 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 378 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 315 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: A7147D79, Price: -1, Order Size: 296,  MARKET - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: A7147D79 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 378 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 315 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 43E1978, Price: -1, Order Size: 613,  MARKET - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 43E1978 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 378 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.4 - 315 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 7978ADDB, Price: -1, Order Size: 707,  MARKET - SELL , time: 16-1-2026-22:26:27-GMT+1
+
+Part fill - ORDER FILLED - SELL 315 Contracts @0.4$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 315 @ $0.4|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 67430BA2, Price: 0.2, Order Size: 336,  LIMIT - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 336 Contracts @0.2$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 315 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 336 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: F04DBC9C, Price: -1, Order Size: 298,  MARKET - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: F04DBC9C CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 315 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 336 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 6408000B, Price: 0.8, Order Size: 815,  LIMIT - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 815 Contracts @0.8$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 315 @ $0.4|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 336 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.8 - 815 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: CA29E347, Price: 0.1, Order Size: 432,  LIMIT - SELL , time: 16-1-2026-22:26:27-GMT+1
+
+ORDER FILLED - SELL 432 Contracts @0.8$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 432 @ $0.8|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 336 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.8 - 383 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 382783F0, Price: -1, Order Size: 913,  MARKET - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 382783F0 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 432 @ $0.8|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 336 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.8 - 383 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 280B189D, Price: -1, Order Size: 181,  MARKET - SELL , time: 16-1-2026-22:26:27-GMT+1
+
+ORDER FILLED - SELL 181 Contracts @0.8$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 181 @ $0.8|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 336 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.8 - 202 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: D636FDEC, Price: -1, Order Size: 452,  MARKET - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: D636FDEC CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 181 @ $0.8|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 336 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.8 - 202 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: A4D778F9, Price: -1, Order Size: 275,  MARKET - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+Part fill - ORDER FILLED - SELL 202 Contracts @0.8$
+Final fill - ORDER FILLED - SELL 73 Contracts @0.2$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 73 @ $0.2|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 263 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║     Ask Book is empty!
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 78D40BE2, Price: 0.8, Order Size: 396,  LIMIT - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+ORDER PLACED - SELL 396 Contracts @0.8$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 73 @ $0.2|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 263 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 396 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 9D1E4BA2, Price: 0.3, Order Size: 74,  LIMIT - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+ORDER PLACED - BUY 74 Contracts @0.3$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 73 @ $0.2|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 263 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 74 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 396 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 64722BE4, Price: 0.2, Order Size: 34,  LIMIT - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+ORDER PLACED - BUY 34 Contracts @0.2$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 73 @ $0.2|
+║---------------------------------------------------------------- 
+║ BID - $ 0.2 - 297 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 74 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 396 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: BA2DD614, Price: 0.1, Order Size: 571,  LIMIT - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+Part fill - ORDER FILLED - SELL 74 Contracts @0.3$ 
+Part fill - ORDER FILLED - SELL 297 Contracts @0.2$ 
+ORDER PLACED - SELL 200 Contracts @0.1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 22 @ $1|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.1 - 200 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 396 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 197A1814, Price: -1, Order Size: 434,  MARKET - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+Part fill - ORDER FILLED - BUY 200 Contracts @0.1$
+Final fill - ORDER FILLED - BUY 234 Contracts @0.8$
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 234 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 162 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 9E343529, Price: -1, Order Size: 929,  MARKET - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER: 9E343529 CANCELLED - insufficient liquidity 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 234 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 162 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 51BE991A, Price: 1, Order Size: 158,  LIMIT - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 158 Contracts @1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 234 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 162 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 158 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 37184E4D, Price: 0.8, Order Size: 12,  LIMIT - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+ORDER FILLED - BUY 12 Contracts @0.8$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║     Bid Book is empty!
+║
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 12 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 150 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 158 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 2E04460A, Price: 0.3, Order Size: 440,  LIMIT - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+ORDER PLACED - BUY 440 Contracts @0.3$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 440 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 12 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 150 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 158 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: BD3C5816, Price: 0.7, Order Size: 294,  LIMIT - SELL , time: 16-1-2026-22:26:29-GMT+1
+
+ORDER PLACED - SELL 294 Contracts @0.7$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 440 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 12 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.7 - 294 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 150 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 158 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 3B282827, Price: 0.4, Order Size: 366,  LIMIT - SELL , time: 16-1-2026-22:26:29-GMT+1
+
+ORDER PLACED - SELL 366 Contracts @0.4$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 440 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 12 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.4 - 366 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 0.7 - 294 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 150 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 158 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+Order ID: 1774FE6, Price: 0.1, Order Size: 850,  LIMIT - BUY , time: 16-1-2026-22:26:29-GMT+1
+
+ORDER PLACED - BUY 850 Contracts @0.1$ 
+╔════════════════════════════════════════════════════════════════════════════════
+║          Book: Main
+║ - 
+
+║    |Last trade: 297 @ $0.2|
+║---------------------------------------------------------------- 
+║ BID - $ 0.1 - 850 contracts
+║;
+║---------------------------------------------------------------- 
+║ BID - $ 0.3 - 440 contracts
+║;
+║===========================================================================
+║===========================================================================
+║
+
+║    |Last trade: 12 @ $0.8|
+║---------------------------------------------------------------- 
+║ ASK - $ 0.4 - 366 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 0.7 - 294 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 0.8 - 150 contracts
+║
+║---------------------------------------------------------------- 
+║ ASK - $ 1 - 158 contracts
+║
+╚════════════════════════════════════════════════════════════════════════════════
+[ Tape at :16-1-2026-22:26:29-GMT+1 ]
+Order ID: 3C61A98E, Price: 0.5, Order Size: 10000,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: D632F94D, Price: 0.4, Order Size: 10000,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 8DC3F430, Price: -1, Order Size: 466,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: B3FD8218, Price: -1, Order Size: 647,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 4170CF8E, Price: -1, Order Size: 319,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 35E44002, Price: 0.8, Order Size: 437,  LIMIT - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: C6570DAC, Price: 0.8, Order Size: 175,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 6382CE49, Price: 0.6, Order Size: 158,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 2EBA430B, Price: 0.7, Order Size: 706,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 8DFEE6F3, Price: -1, Order Size: 351,  MARKET - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 133E67F0, Price: 0.4, Order Size: 239,  LIMIT - BUY , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 96E84129, Price: -1, Order Size: 804,  MARKET - SELL , time: 16-1-2026-22:26:19-GMT+1
+
+Order ID: 6E064DD8, Price: -1, Order Size: 860,  MARKET - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: 29EBE2E9, Price: 0.1, Order Size: 128,  LIMIT - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: 49A959E5, Price: 0.9, Order Size: 867,  LIMIT - SELL , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: 268A4E8A, Price: 0.8, Order Size: 272,  LIMIT - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: E2E80477, Price: -1, Order Size: 633,  MARKET - SELL , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: 179249AA, Price: 1, Order Size: 381,  LIMIT - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: 74404DAF, Price: 1, Order Size: 560,  LIMIT - SELL , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: 6BA26A2, Price: -1, Order Size: 995,  MARKET - SELL , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: E25C0420, Price: 0.9, Order Size: 298,  LIMIT - BUY , time: 16-1-2026-22:26:20-GMT+1
+
+Order ID: AFEA10AC, Price: -1, Order Size: 413,  MARKET - BUY , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: 85F6F447, Price: 0.3, Order Size: 934,  LIMIT - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: BDC571F, Price: -1, Order Size: 975,  MARKET - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: 10F1344F, Price: -1, Order Size: 484,  MARKET - BUY , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: 34190639, Price: 0.6, Order Size: 679,  LIMIT - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: 57520415, Price: 0.1, Order Size: 277,  LIMIT - BUY , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: 2B993C07, Price: -1, Order Size: 638,  MARKET - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: 9C30E94E, Price: -1, Order Size: 122,  MARKET - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: 6A61AE3E, Price: 0.5, Order Size: 184,  LIMIT - SELL , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: AFE6FA64, Price: -1, Order Size: 513,  MARKET - BUY , time: 16-1-2026-22:26:21-GMT+1
+
+Order ID: 4DECA5BF, Price: 0.6, Order Size: 271,  LIMIT - SELL , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: 553C01A8, Price: 0.9, Order Size: 506,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: F5DE97BF, Price: -1, Order Size: 478,  MARKET - SELL , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: B646E96B, Price: 0.7, Order Size: 481,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: 3E08D227, Price: -1, Order Size: 496,  MARKET - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: A0FD5609, Price: 0.7, Order Size: 373,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: 745D2FC6, Price: 0.6, Order Size: 963,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: 917EC2A7, Price: -1, Order Size: 715,  MARKET - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: B5C9A8D0, Price: 0.8, Order Size: 307,  LIMIT - BUY , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: 9210B547, Price: -1, Order Size: 422,  MARKET - SELL , time: 16-1-2026-22:26:22-GMT+1
+
+Order ID: 1D0A7EDC, Price: 0.9, Order Size: 825,  LIMIT - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: A123B4CC, Price: -1, Order Size: 427,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: 3136E31D, Price: -1, Order Size: 503,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: 518728C9, Price: -1, Order Size: 592,  MARKET - BUY , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: 785B5EB0, Price: -1, Order Size: 609,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: 7890A89F, Price: -1, Order Size: 337,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: 8512F1F8, Price: 0.9, Order Size: 284,  LIMIT - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: F78A6C2A, Price: 0.6, Order Size: 78,  LIMIT - BUY , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: BE992F99, Price: -1, Order Size: 295,  MARKET - SELL , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: 2091429E, Price: -1, Order Size: 139,  MARKET - BUY , time: 16-1-2026-22:26:23-GMT+1
+
+Order ID: 99EAAD86, Price: -1, Order Size: 206,  MARKET - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: 4E587AB4, Price: -1, Order Size: 939,  MARKET - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: FE59B808, Price: 1, Order Size: 22,  LIMIT - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: 408D09C5, Price: -1, Order Size: 48,  MARKET - BUY , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: 65F541F, Price: 0.9, Order Size: 534,  LIMIT - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: 3A4F9801, Price: 0.1, Order Size: 168,  LIMIT - BUY , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: 7630FA34, Price: -1, Order Size: 86,  MARKET - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: 6156C40, Price: -1, Order Size: 957,  MARKET - SELL , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: ED4CCB47, Price: -1, Order Size: 673,  MARKET - BUY , time: 16-1-2026-22:26:24-GMT+1
+
+Order ID: 50A9A74E, Price: 0.5, Order Size: 301,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: 34A60CD1, Price: 0.6, Order Size: 266,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: F28C27C6, Price: -1, Order Size: 368,  MARKET - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: B789E47E, Price: 0.5, Order Size: 424,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: F111AFB4, Price: -1, Order Size: 810,  MARKET - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: 4F2D99A1, Price: 0.3, Order Size: 317,  LIMIT - SELL , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: 6D392816, Price: -1, Order Size: 618,  MARKET - SELL , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: 805ACDFD, Price: 0.1, Order Size: 313,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: 94B0BE0, Price: 0.9, Order Size: 19,  LIMIT - BUY , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: 9F78212B, Price: -1, Order Size: 166,  MARKET - SELL , time: 16-1-2026-22:26:25-GMT+1
+
+Order ID: FAAC8477, Price: -1, Order Size: 230,  MARKET - SELL , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: A4C7007, Price: 0.4, Order Size: 485,  LIMIT - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: 5A286CFE, Price: 0.4, Order Size: 208,  LIMIT - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: 7727C9E2, Price: 0.7, Order Size: 743,  LIMIT - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: 1EE5BC1D, Price: 0.6, Order Size: 332,  LIMIT - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: ACEAFD63, Price: -1, Order Size: 206,  MARKET - SELL , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: 64A491EC, Price: 0.5, Order Size: 313,  LIMIT - SELL , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: DA337925, Price: -1, Order Size: 934,  MARKET - SELL , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: 43978167, Price: -1, Order Size: 721,  MARKET - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: A7147D79, Price: -1, Order Size: 296,  MARKET - BUY , time: 16-1-2026-22:26:26-GMT+1
+
+Order ID: 43E1978, Price: -1, Order Size: 613,  MARKET - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: 7978ADDB, Price: -1, Order Size: 707,  MARKET - SELL , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: 67430BA2, Price: 0.2, Order Size: 336,  LIMIT - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: F04DBC9C, Price: -1, Order Size: 298,  MARKET - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: 6408000B, Price: 0.8, Order Size: 815,  LIMIT - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: CA29E347, Price: 0.1, Order Size: 432,  LIMIT - SELL , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: 382783F0, Price: -1, Order Size: 913,  MARKET - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: 280B189D, Price: -1, Order Size: 181,  MARKET - SELL , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: D636FDEC, Price: -1, Order Size: 452,  MARKET - BUY , time: 16-1-2026-22:26:27-GMT+1
+
+Order ID: A4D778F9, Price: -1, Order Size: 275,  MARKET - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: 78D40BE2, Price: 0.8, Order Size: 396,  LIMIT - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: 9D1E4BA2, Price: 0.3, Order Size: 74,  LIMIT - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: 64722BE4, Price: 0.2, Order Size: 34,  LIMIT - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: BA2DD614, Price: 0.1, Order Size: 571,  LIMIT - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: 197A1814, Price: -1, Order Size: 434,  MARKET - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: 9E343529, Price: -1, Order Size: 929,  MARKET - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: 51BE991A, Price: 1, Order Size: 158,  LIMIT - SELL , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: 37184E4D, Price: 0.8, Order Size: 12,  LIMIT - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: 2E04460A, Price: 0.3, Order Size: 440,  LIMIT - BUY , time: 16-1-2026-22:26:28-GMT+1
+
+Order ID: BD3C5816, Price: 0.7, Order Size: 294,  LIMIT - SELL , time: 16-1-2026-22:26:29-GMT+1
+
+Order ID: 3B282827, Price: 0.4, Order Size: 366,  LIMIT - SELL , time: 16-1-2026-22:26:29-GMT+1
+
+Order ID: 1774FE6, Price: 0.1, Order Size: 850,  LIMIT - BUY , time: 16-1-2026-22:26:29-GMT+1
+
+[=================== SESSIOND END : 16-1-2026-22:26:29-GMT+1 ===================]

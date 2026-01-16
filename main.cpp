@@ -5,6 +5,7 @@
 #include <queue>
 #include <map>
 #include <thread>
+#include <SFML/Window.hpp>
 
 void clearscreen(){
     std::cout << "\033c";
@@ -13,27 +14,50 @@ void clearscreen(){
 int main(){
 
     using namespace std;
- 
-    std::queue<order> Orderque;
-    std::queue<order> Orderque2;
+    
+    
     orderbook Mainbook("Main");
         //{{1, 2},{3, 4}};
         // ORDER MANAGEMENT //
-    std::queue<order> queue;
-    createOrderBatch(100, queue);
-    ProcessOrderBatch(queue, Mainbook, 'a');
+    tape TAPE;
+    
+    //initial market liquidity injection at a prices of selling high and buying low so no trades execut, with a spread of 0.1 
+    order liq_sell;
+    liq_sell.order_side = order::SELL;
+    liq_sell.order_size = 10000;
+    liq_sell.order_type = order::LIMIT;
+    liq_sell.price = 0.5;
+    TAPE.addToTape(liq_sell);
+
+    order liq_buy;
+    liq_buy.order_side = order::BUY;
+    liq_buy.order_size = 10000;
+    liq_buy.order_type = order::LIMIT;
+    liq_buy.price = 0.4;
+    TAPE.addToTape(liq_buy);
+
+    Mainbook.executeOrder(liq_sell);
+    Mainbook.executeOrder(liq_buy);
+
     Mainbook.PrintBook();
-    int orders = 30; //cleaner
+    int orders = 100; //cleaner
+    std::queue<order> queue;
+    //createOrderBatch(100, queue); commented out for now
+    //ProcessOrderBatch(queue, Mainbook); commented out for now 
     for (int i=0;i<orders;i++){
+        //clearscreen();
         order neworder;
-        neworder.order_side = order::BUY;
+        TAPE.addToTape(neworder);
         neworder.printOrder();
         Mainbook.executeOrder(neworder);
         Mainbook.PrintBook();
         wait(100);
     }
+    auto now = getTime();
+    TAPE.PrintTape();
+    cout << "[=================== SESSIOND END : " << now << " ===================]";
 
-    return 0;
+        return 0;
 }
 
 // order management :

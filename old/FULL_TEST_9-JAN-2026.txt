@@ -1,0 +1,966 @@
+Order ID: 2D8D586B, Price: -1, Order Size: 746,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: CE3C0801, Price: -1, Order Size: 144,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 9165B091, Price: 0.8, Order Size: 213,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 13BA1A97, Price: -1, Order Size: 285,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 16B472B4, Price: -1, Order Size: 312,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: F60FCF79, Price: 0.5, Order Size: 115,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 160F5BB3, Price: -1, Order Size: 827,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: F41737ED, Price: -1, Order Size: 40,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 52A85A75, Price: 1, Order Size: 429,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: D210D92B, Price: 0.2, Order Size: 813,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 702FF547, Price: 0.5, Order Size: 935,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: EA036A30, Price: 0.4, Order Size: 801,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: EF552EF1, Price: -1, Order Size: 304,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: D635128A, Price: 0.7, Order Size: 823,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: A797C5F6, Price: 0.4, Order Size: 215,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 63217F94, Price: -1, Order Size: 148,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 4C4127A0, Price: 0.7, Order Size: 387,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 7585730D, Price: 0.4, Order Size: 278,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 18F75C53, Price: 1, Order Size: 273,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 79613454, Price: -1, Order Size: 94,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 7618A481, Price: 0.6, Order Size: 9,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 9278F6E8, Price: -1, Order Size: 298,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: F4020608, Price: 0.8, Order Size: 213,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 5BCE0BB1, Price: -1, Order Size: 610,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 6F356B6A, Price: 0.1, Order Size: 491,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: A38E4604, Price: -1, Order Size: 616,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: F227CD6E, Price: -1, Order Size: 314,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 7A77D9C4, Price: 0.4, Order Size: 390,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 5C66212A, Price: 0.7, Order Size: 254,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 5E59E015, Price: 0.7, Order Size: 363,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 985CB6CC, Price: 0.8, Order Size: 874,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 8452E23B, Price: -1, Order Size: 327,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 42E208A2, Price: 0.7, Order Size: 531,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: C7A06693, Price: -1, Order Size: 726,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 235187DB, Price: -1, Order Size: 27,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 66A899E6, Price: 0.6, Order Size: 979,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 938E19, Price: -1, Order Size: 708,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: C47D07EE, Price: 0.1, Order Size: 486,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: FFEBDAB1, Price: 0.8, Order Size: 921,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 487AC714, Price: -1, Order Size: 353,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: C48F0368, Price: 0.4, Order Size: 93,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 363B820C, Price: 0.9, Order Size: 219,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 2DCD1D6E, Price: 0.1, Order Size: 628,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: F4F16FE0, Price: 0.8, Order Size: 191,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 352E9237, Price: -1, Order Size: 745,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 8B4AEC7F, Price: 0.4, Order Size: 231,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 77A5B2A0, Price: -1, Order Size: 676,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: A0A9D0FB, Price: 0.9, Order Size: 231,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 555E0412, Price: 0.5, Order Size: 650,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 2FFCCD5A, Price: -1, Order Size: 288,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 197EFE69, Price: -1, Order Size: 658,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: ED6EC6C0, Price: -1, Order Size: 278,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 303C5A1E, Price: -1, Order Size: 366,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 6F26D5B0, Price: -1, Order Size: 385,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: A0607679, Price: -1, Order Size: 117,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: E9145EDE, Price: 1, Order Size: 533,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 87CB83D2, Price: -1, Order Size: 584,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: D1E6AA95, Price: -1, Order Size: 885,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 2DA804E1, Price: 0.2, Order Size: 916,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 8749C441, Price: -1, Order Size: 324,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: C69BFEED, Price: -1, Order Size: 522,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 19F30C41, Price: -1, Order Size: 420,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: E89B5FA6, Price: 0.8, Order Size: 615,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 38DBE8B9, Price: -1, Order Size: 981,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 634179FB, Price: 0.2, Order Size: 997,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 3056953B, Price: 0.7, Order Size: 849,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: BF3C85E, Price: 0.1, Order Size: 539,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 65800ABF, Price: 0.2, Order Size: 935,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 639E613E, Price: 0.2, Order Size: 743,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 2BA636BC, Price: 0.1, Order Size: 315,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 2BE40450, Price: -1, Order Size: 583,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: CE74E9AC, Price: 0.4, Order Size: 220,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: AE1B8DDD, Price: 0.3, Order Size: 271,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 35753CB3, Price: -1, Order Size: 65,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 610DFD36, Price: -1, Order Size: 672,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 14B69F57, Price: -1, Order Size: 282,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: F8E9182E, Price: 0.9, Order Size: 426,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: C8BCAB26, Price: 0.4, Order Size: 376,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 62BD4DB6, Price: -1, Order Size: 84,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 11530420, Price: 0.1, Order Size: 692,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 4A90D5FC, Price: -1, Order Size: 435,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 75E4E8CF, Price: -1, Order Size: 614,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 1FBB1B75, Price: -1, Order Size: 593,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: C48F43FD, Price: 1, Order Size: 903,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: A7DDB66B, Price: -1, Order Size: 834,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: D29D1DA0, Price: 0.8, Order Size: 439,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: EEE37250, Price: -1, Order Size: 112,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 7B64615A, Price: 0.5, Order Size: 858,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 84B081DB, Price: -1, Order Size: 496,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: F817DEDF, Price: -1, Order Size: 541,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: A56D05FA, Price: 0.8, Order Size: 852,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: E85B287, Price: 0.7, Order Size: 867,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 703B8E89, Price: 0.9, Order Size: 911,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 49808F04, Price: 0.4, Order Size: 241,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 9721FAE3, Price: -1, Order Size: 211,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 2D083E58, Price: 0.6, Order Size: 155,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 82060B40, Price: -1, Order Size: 589,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: A2FA5B2E, Price: 0.7, Order Size: 236,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: C9AB7CB4, Price: -1, Order Size: 142,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: BCDDC2E0, Price: 0.1, Order Size: 342,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER: 2D8D586B CANCELLED - insufficient liquidity 
+ASK BOOK IS EMPTY!
+ORDER: CE3C0801 CANCELLED - insufficient liquidity 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 213 Contracts @0.8$ 
+ASK BOOK IS EMPTY!
+ORDER: 13BA1A97 CANCELLED - insufficient liquidity 
+ASK BOOK IS EMPTY!
+ORDER: 16B472B4 CANCELLED - insufficient liquidity 
+ORDER FILLED - SELL 115 Contracts @0.8$ 
+Part fill - ORDER FILLED - SELL 98 Contracts @0.8$
+ASK BOOK IS EMPTY!
+ORDER: F41737ED CANCELLED - insufficient liquidity 
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 429 Contracts @1$ 
+ORDER PLACED - BUY 813 Contracts @0.2$ 
+ORDER PLACED - SELL 935 Contracts @0.5$ 
+ORDER PLACED - BUY 801 Contracts @0.4$ 
+ORDER FILLED - BUY 304 Contracts @0.5$
+ORDER PLACED - SELL 823 Contracts @0.7$ 
+ORDER FILLED - SELL 215 Contracts @0.4$ 
+ORDER FILLED - BUY 148 Contracts @0.5$
+ORDER FILLED - BUY 387 Contracts @0.5$ 
+ORDER FILLED - SELL 278 Contracts @0.4$ 
+Part fill - ORDER FILLED - BUY 96 Contracts @0.5$ 
+Final fill - ORDER FILLED - BUY 177 Contracts @0.7$ 
+ORDER FILLED - BUY 94 Contracts @0.7$
+ORDER PLACED - BUY 9 Contracts @0.6$ 
+ORDER FILLED - BUY 298 Contracts @0.7$
+ORDER FILLED - BUY 213 Contracts @0.7$ 
+Part fill - ORDER FILLED - SELL 9 Contracts @0.6$
+Part fill - ORDER FILLED - SELL 308 Contracts @0.4$
+Final fill - ORDER FILLED - SELL 293 Contracts @0.2$
+ORDER PLACED - BUY 491 Contracts @0.1$ 
+Part fill - ORDER FILLED - SELL 520 Contracts @0.2$
+Final fill - ORDER FILLED - SELL 96 Contracts @0.1$
+ORDER FILLED - SELL 314 Contracts @0.1$
+ORDER PLACED - SELL 390 Contracts @0.4$ 
+ORDER FILLED - BUY 254 Contracts @0.4$ 
+ORDER PLACED - SELL 363 Contracts @0.7$ 
+ORDER PLACED - SELL 874 Contracts @0.8$ 
+Part fill - ORDER FILLED - SELL 81 Contracts @0.1$
+Part fill - ORDER FILLED - BUY 136 Contracts @0.4$ 
+Final fill - ORDER FILLED - BUY 395 Contracts @0.7$ 
+BID BOOK IS EMPTY!
+ORDER: C7A06693 CANCELLED - insufficient liquidity 
+BID BOOK IS EMPTY!
+ORDER: 235187DB CANCELLED - insufficient liquidity 
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 979 Contracts @0.6$ 
+ORDER FILLED - BUY 708 Contracts @0.6$
+ORDER PLACED - BUY 486 Contracts @0.1$ 
+Part fill - ORDER FILLED - BUY 271 Contracts @0.6$ 
+Part fill - ORDER FILLED - BUY 9 Contracts @0.7$ 
+Final fill - ORDER FILLED - BUY 641 Contracts @0.8$ 
+ORDER FILLED - SELL 353 Contracts @0.1$
+ORDER PLACED - BUY 93 Contracts @0.4$ 
+ORDER PLACED - SELL 219 Contracts @0.9$ 
+Part fill - ORDER FILLED - SELL 93 Contracts @0.4$ 
+Part fill - ORDER FILLED - SELL 133 Contracts @0.1$ 
+ORDER PLACED - SELL 402 Contracts @0.1$ 
+ORDER FILLED - BUY 191 Contracts @0.1$ 
+Part fill - ORDER FILLED - BUY 211 Contracts @0.1$
+Part fill - ORDER FILLED - BUY 233 Contracts @0.8$
+Part fill - ORDER FILLED - BUY 219 Contracts @0.9$
+Final fill - ORDER FILLED - BUY 82 Contracts @1$
+ORDER PLACED - BUY 231 Contracts @0.4$ 
+Part fill - ORDER FILLED - SELL 231 Contracts @0.4$
+ORDER PLACED - BUY 231 Contracts @0.9$ 
+Part fill - ORDER FILLED - SELL 231 Contracts @0.9$ 
+ORDER PLACED - SELL 419 Contracts @0.5$ 
+ORDER FILLED - BUY 288 Contracts @0.5$
+BID BOOK IS EMPTY!
+ORDER: 197EFE69 CANCELLED - insufficient liquidity 
+Part fill - ORDER FILLED - BUY 131 Contracts @0.5$
+Final fill - ORDER FILLED - BUY 147 Contracts @1$
+Part fill - ORDER FILLED - BUY 200 Contracts @1$
+BID BOOK IS EMPTY!
+ORDER: 6F26D5B0 CANCELLED - insufficient liquidity 
+BID BOOK IS EMPTY!
+ORDER: A0607679 CANCELLED - insufficient liquidity 
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 533 Contracts @1$ 
+ASK BOOK IS EMPTY!
+ORDER: 87CB83D2 CANCELLED - insufficient liquidity 
+Part fill - ORDER FILLED - SELL 533 Contracts @1$
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 916 Contracts @0.2$ 
+BID BOOK IS EMPTY!
+ORDER: 8749C441 CANCELLED - insufficient liquidity 
+BID BOOK IS EMPTY!
+ORDER: C69BFEED CANCELLED - insufficient liquidity 
+ORDER FILLED - BUY 420 Contracts @0.2$
+Part fill - ORDER FILLED - BUY 496 Contracts @0.2$ 
+ORDER PLACED - BUY 119 Contracts @0.8$ 
+ASK BOOK IS EMPTY!
+ORDER: 38DBE8B9 CANCELLED - insufficient liquidity 
+Part fill - ORDER FILLED - SELL 119 Contracts @0.8$ 
+ORDER PLACED - SELL 878 Contracts @0.2$ 
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 849 Contracts @0.7$ 
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 539 Contracts @0.1$ 
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 935 Contracts @0.2$ 
+Part fill - ORDER FILLED - BUY 539 Contracts @0.1$ 
+Final fill - ORDER FILLED - BUY 204 Contracts @0.2$ 
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 315 Contracts @0.1$ 
+BID BOOK IS EMPTY!
+ORDER: 2BE40450 CANCELLED - insufficient liquidity 
+ORDER FILLED - BUY 220 Contracts @0.1$ 
+Part fill - ORDER FILLED - BUY 95 Contracts @0.1$ 
+Final fill - ORDER FILLED - BUY 176 Contracts @0.2$ 
+BID BOOK IS EMPTY!
+ORDER: 35753CB3 CANCELLED - insufficient liquidity 
+BID BOOK IS EMPTY!
+ORDER: 610DFD36 CANCELLED - insufficient liquidity 
+ORDER FILLED - BUY 282 Contracts @0.2$
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 426 Contracts @0.9$ 
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 376 Contracts @0.4$ 
+BID BOOK IS EMPTY!
+ORDER: 62BD4DB6 CANCELLED - insufficient liquidity 
+ORDER PLACED - BUY 692 Contracts @0.1$ 
+ORDER FILLED - BUY 435 Contracts @0.2$
+ORDER FILLED - SELL 614 Contracts @0.1$
+ORDER FILLED - BUY 593 Contracts @0.2$
+ORDER PLACED - SELL 903 Contracts @1$ 
+Part fill - ORDER FILLED - BUY 123 Contracts @0.2$
+Part fill - ORDER FILLED - BUY 376 Contracts @0.4$
+Final fill - ORDER FILLED - BUY 335 Contracts @0.7$
+ORDER FILLED - BUY 439 Contracts @0.7$ 
+Part fill - ORDER FILLED - BUY 75 Contracts @0.7$
+Final fill - ORDER FILLED - BUY 37 Contracts @0.9$
+ORDER PLACED - SELL 858 Contracts @0.5$ 
+ORDER FILLED - BUY 496 Contracts @0.5$
+Part fill - ORDER FILLED - BUY 362 Contracts @0.5$
+Final fill - ORDER FILLED - BUY 179 Contracts @0.9$
+ORDER PLACED - BUY 852 Contracts @0.8$ 
+Part fill - ORDER FILLED - SELL 852 Contracts @0.8$ 
+ORDER PLACED - SELL 15 Contracts @0.7$ 
+ORDER PLACED - SELL 911 Contracts @0.9$ 
+ORDER PLACED - SELL 241 Contracts @0.4$ 
+ORDER FILLED - BUY 211 Contracts @0.4$
+Part fill - ORDER FILLED - BUY 30 Contracts @0.4$ 
+ORDER PLACED - BUY 125 Contracts @0.6$ 
+Part fill - ORDER FILLED - BUY 15 Contracts @0.7$
+Final fill - ORDER FILLED - BUY 574 Contracts @0.9$
+ORDER PLACED - SELL 236 Contracts @0.7$ 
+ORDER FILLED - BUY 142 Contracts @0.7$
+ORDER PLACED - BUY 342 Contracts @0.1$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.1 - 420 contracts
+
+---------------------------------------------------------------- 
+ BID - $ 0.6 - 125 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.7 - 94 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 547 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 903 contracts
+
+Order ID: 617EF80, Price: 0.3, Order Size: 640,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Part fill - ORDER FILLED - SELL 125 Contracts @0.6$ 
+ORDER PLACED - SELL 515 Contracts @0.3$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.1 - 420 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.3 - 515 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.7 - 94 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 547 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 903 contracts
+
+Order ID: 26957E18, Price: 0.1, Order Size: 209,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+ORDER FILLED - SELL 209 Contracts @0.1$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.1 - 211 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.3 - 515 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.7 - 94 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 547 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 903 contracts
+
+Order ID: 3583A1E7, Price: -1, Order Size: 678,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Part fill - ORDER FILLED - SELL 211 Contracts @0.1$
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.3 - 515 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.7 - 94 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 547 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 903 contracts
+
+Order ID: 783C5AD6, Price: -1, Order Size: 439,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+ORDER FILLED - BUY 439 Contracts @0.3$
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.3 - 76 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.7 - 94 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 547 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 903 contracts
+
+Order ID: F8F2AC11, Price: 0.8, Order Size: 103,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 103 Contracts @0.8$ 
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.3 - 76 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.7 - 94 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 103 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 547 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 903 contracts
+
+Order ID: C60B4057, Price: -1, Order Size: 931,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Part fill - ORDER FILLED - BUY 76 Contracts @0.3$
+Part fill - ORDER FILLED - BUY 94 Contracts @0.7$
+Part fill - ORDER FILLED - BUY 103 Contracts @0.8$
+Part fill - ORDER FILLED - BUY 547 Contracts @0.9$
+Final fill - ORDER FILLED - BUY 111 Contracts @1$
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 792 contracts
+
+Order ID: E805E7F6, Price: -1, Order Size: 960,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Part fill - ORDER FILLED - BUY 792 Contracts @1$
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: 24C85B47, Price: 0.8, Order Size: 479,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 479 Contracts @0.8$ 
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 479 contracts
+
+Order ID: DBB5DF61, Price: 0.8, Order Size: 854,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Part fill - ORDER FILLED - BUY 479 Contracts @0.8$ 
+ORDER PLACED - BUY 375 Contracts @0.8$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 375 contracts
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: 9DAD0A92, Price: 0.8, Order Size: 322,  LIMIT - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 322 Contracts @0.8$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 697 contracts
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: 4E71474A, Price: -1, Order Size: 795,  MARKET - SELL , time: 9-1-2026-17:59:59-GMT+1
+
+Part fill - ORDER FILLED - SELL 697 Contracts @0.8$
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: 9FA8C9F7, Price: -1, Order Size: 946,  MARKET - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: 9FA8C9F7 CANCELLED - insufficient liquidity 
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: 31D854F3, Price: 0.8, Order Size: 545,  LIMIT - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 545 Contracts @0.8$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 545 contracts
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: E6A1BF1F, Price: 0.2, Order Size: 331,  LIMIT - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER PLACED - BUY 331 Contracts @0.2$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.2 - 331 contracts
+
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 545 contracts
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: DA928D99, Price: -1, Order Size: 223,  MARKET - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: DA928D99 CANCELLED - insufficient liquidity 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.2 - 331 contracts
+
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 545 contracts
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: C71248E8, Price: -1, Order Size: 187,  MARKET - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: C71248E8 CANCELLED - insufficient liquidity 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.2 - 331 contracts
+
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 545 contracts
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: F7541D38, Price: -1, Order Size: 310,  MARKET - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+ASK BOOK IS EMPTY!
+ORDER: F7541D38 CANCELLED - insufficient liquidity 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.2 - 331 contracts
+
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 545 contracts
+
+===========================================================================
+===========================================================================
+
+Ask Book is empty!
+Order ID: BDDF1937, Price: 1, Order Size: 152,  LIMIT - SELL , time: 9-1-2026-17:59:59-GMT+1
+
+ORDER PLACED - SELL 152 Contracts @1$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.2 - 331 contracts
+
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 545 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: 4D6779B7, Price: -1, Order Size: 479,  MARKET - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+ORDER FILLED - SELL 479 Contracts @0.8$
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.2 - 331 contracts
+
+---------------------------------------------------------------- 
+ BID - $ 0.8 - 66 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: B2D5254C, Price: -1, Order Size: 876,  MARKET - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+Part fill - ORDER FILLED - SELL 66 Contracts @0.8$
+Part fill - ORDER FILLED - SELL 331 Contracts @0.2$
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: 76276EA3, Price: 0.5, Order Size: 958,  LIMIT - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 958 Contracts @0.5$ 
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.5 - 958 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: 570679F, Price: 0.5, Order Size: 324,  LIMIT - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 324 Contracts @0.5$ 
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.5 - 1282 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: EF2CD70, Price: -1, Order Size: 385,  MARKET - BUY , time: 9-1-2026-18:0:0-GMT+1
+
+ORDER FILLED - BUY 385 Contracts @0.5$
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.5 - 897 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: 5304D683, Price: 0.8, Order Size: 185,  LIMIT - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 185 Contracts @0.8$ 
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.5 - 897 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 185 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: A390F166, Price: -1, Order Size: 648,  MARKET - BUY , time: 9-1-2026-18:0:0-GMT+1
+
+ORDER FILLED - BUY 648 Contracts @0.5$
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.5 - 249 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 185 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: 965B0A7D, Price: 0.9, Order Size: 571,  LIMIT - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+BID BOOK IS EMPTY!
+ORDER PLACED - SELL 571 Contracts @0.9$ 
+Book: Main
+ - 
+Bid Book is empty!
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.5 - 249 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 185 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 571 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: 4CDBC5A4, Price: 0.5, Order Size: 564,  LIMIT - BUY , time: 9-1-2026-18:0:0-GMT+1
+
+Part fill - ORDER FILLED - BUY 249 Contracts @0.5$ 
+ORDER PLACED - BUY 315 Contracts @0.5$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.5 - 315 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 185 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 571 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: C57D2D8E, Price: -1, Order Size: 259,  MARKET - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+ORDER FILLED - SELL 259 Contracts @0.5$
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.5 - 56 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 185 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 571 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: 95C5F575, Price: 0.2, Order Size: 984,  LIMIT - BUY , time: 9-1-2026-18:0:1-GMT+1
+
+ORDER PLACED - BUY 984 Contracts @0.2$ 
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.2 - 984 contracts
+
+---------------------------------------------------------------- 
+ BID - $ 0.5 - 56 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 185 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 571 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+Order ID: 8D2A1233, Price: -1, Order Size: 510,  MARKET - SELL , time: 9-1-2026-18:0:1-GMT+1
+
+Part fill - ORDER FILLED - SELL 56 Contracts @0.5$
+Final fill - ORDER FILLED - SELL 454 Contracts @0.2$
+Book: Main
+ - 
+---------------------------------------------------------------- 
+ BID - $ 0.2 - 530 contracts
+
+===========================================================================
+===========================================================================
+
+---------------------------------------------------------------- 
+ ASK - $ 0.8 - 185 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 0.9 - 571 contracts
+
+---------------------------------------------------------------- 
+ ASK - $ 1 - 152 contracts
+
+[ Tape at :9-1-2026-18:0:1-GMT+1 ]
+Order ID: 617EF80, Price: 0.3, Order Size: 640,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 26957E18, Price: 0.1, Order Size: 209,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 3583A1E7, Price: -1, Order Size: 678,  MARKET - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 783C5AD6, Price: -1, Order Size: 439,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: F8F2AC11, Price: 0.8, Order Size: 103,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: C60B4057, Price: -1, Order Size: 931,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: E805E7F6, Price: -1, Order Size: 960,  MARKET - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 24C85B47, Price: 0.8, Order Size: 479,  LIMIT - SELL , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: DBB5DF61, Price: 0.8, Order Size: 854,  LIMIT - BUY , time: 9-1-2026-17:59:58-GMT+1
+
+Order ID: 9DAD0A92, Price: 0.8, Order Size: 322,  LIMIT - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: 4E71474A, Price: -1, Order Size: 795,  MARKET - SELL , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: 9FA8C9F7, Price: -1, Order Size: 946,  MARKET - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: 31D854F3, Price: 0.8, Order Size: 545,  LIMIT - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: E6A1BF1F, Price: 0.2, Order Size: 331,  LIMIT - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: DA928D99, Price: -1, Order Size: 223,  MARKET - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: C71248E8, Price: -1, Order Size: 187,  MARKET - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: F7541D38, Price: -1, Order Size: 310,  MARKET - BUY , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: BDDF1937, Price: 1, Order Size: 152,  LIMIT - SELL , time: 9-1-2026-17:59:59-GMT+1
+
+Order ID: 4D6779B7, Price: -1, Order Size: 479,  MARKET - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: B2D5254C, Price: -1, Order Size: 876,  MARKET - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: 76276EA3, Price: 0.5, Order Size: 958,  LIMIT - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: 570679F, Price: 0.5, Order Size: 324,  LIMIT - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: EF2CD70, Price: -1, Order Size: 385,  MARKET - BUY , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: 5304D683, Price: 0.8, Order Size: 185,  LIMIT - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: A390F166, Price: -1, Order Size: 648,  MARKET - BUY , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: 965B0A7D, Price: 0.9, Order Size: 571,  LIMIT - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: 4CDBC5A4, Price: 0.5, Order Size: 564,  LIMIT - BUY , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: C57D2D8E, Price: -1, Order Size: 259,  MARKET - SELL , time: 9-1-2026-18:0:0-GMT+1
+
+Order ID: 95C5F575, Price: 0.2, Order Size: 984,  LIMIT - BUY , time: 9-1-2026-18:0:1-GMT+1
+
+Order ID: 8D2A1233, Price: -1, Order Size: 510,  MARKET - SELL , time: 9-1-2026-18:0:1-GMT+1
+
+[=================== SESSIOND END : 9-1-2026-18:0:1-GMT+1 ===================]
